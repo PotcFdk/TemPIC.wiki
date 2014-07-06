@@ -47,4 +47,4 @@ server {
 }
 ```
 
-After that, TemPIC should be available under `tempic.example.com`!
+After that, TemPIC should be available at `tempic.example.com`!
