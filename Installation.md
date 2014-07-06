@@ -20,4 +20,5 @@ so make sure you choose the correct one for your configuration.
 
 Next, login and we should be in an empty home directory at `/home/tempic`.  
 Now let's download tempic:  
-`git clone https://github.com/PotcFdk/TemPIC` 
+`git clone https://github.com/PotcFdk/TemPIC`  
+TemPIC should now be installed in `/home/tempic/TemPIC` - great!
