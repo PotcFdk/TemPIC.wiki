@@ -22,3 +22,29 @@ Next, login and we should be in an empty home directory at `/home/tempic`.
 Now let's download tempic:  
 `git clone https://github.com/PotcFdk/TemPIC`  
 TemPIC should now be installed in `/home/tempic/TemPIC` - great!
+
+The last step we need to do is add it to the webserver.  
+How exactly you are going to do that, depends on your setup,  
+you basically need to make the `/home/tempic/TemPIC/web` available to the webserver.  
+Here is how the reference system, running nginx with php5-fpm, was deployed:  
+`ln -s /home/tempic/TemPIC /var/www/tempic`  
+Then a subdomain was configured in `/etc/nginx/sites-available/tempic`:  
+```
+server {
+        listen 80;
+        server_name tempic.example.com;
+        index index.php index.htm index.html;
+        client_max_body_size 20M;
+        root /var/www/tempic/;
+        location ~ \.php$ {
+            try_files $uri =404;
+            fastcgi_pass   unix:/var/run/php5-fpm.sock;
+            fastcgi_index  index.php;
+            fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+            fastcgi_param  PHP_VALUE "upload_max_filesize=500M \n post_max_size$
+            include        fastcgi_params;
+        }
+}
+```
+
+After that, TemPIC should be available under `tempic.example.com`!
