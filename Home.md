@@ -7,5 +7,6 @@ these pages might help:
 [2. Configuration (Part 1)](https://github.com/PotcFdk/TemPIC/wiki/2.-Configuration-(Part-1))  
 [3. Configuration (Part 2)](https://github.com/PotcFdk/TemPIC/wiki/3.-Configuration-(Part-2))
 
-If you want to use rewriting rules to make album links shorter, see this:
+If you want to use rewriting rules to make album links shorter, see this:  
+
 [4. Advanced: Custom album URLs](https://github.com/PotcFdk/TemPIC/wiki/4.-Advanced:-Custom-album-URLs)
