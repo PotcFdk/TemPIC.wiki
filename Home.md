@@ -1,4 +1,5 @@
 Welcome to the TemPIC wiki!
+( Information: The wiki is outdated and will be updated in the near future. )
 
 If you want to install and configure TemPIC on your own server,  
 these pages might help:  
